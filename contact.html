@@ -37,20 +37,24 @@
 
     <section class="card">
       <h2>Send an Inquiry or Pre-Order Request</h2>
-      <p>Planning a family dinner, office breakfast, or weekend pickup? Fill out the form below at least 48 hours in advance and our team will confirm your order details by email.</p>
+      <p>Planning a family dinner, office breakfast, or weekend pickup? Fill out the form below and our team will confirm your order details by email.</p>
 
-      <form action="#" method="post" class="order-form">
+      <div id="storage-banner" class="storage-notice" hidden></div>
+
+      <form id="preorder-form" action="#" method="post" class="order-form" novalidate>
         <fieldset>
           <legend>Customer Contact Details</legend>
 
           <div class="form-group">
             <label for="customer-name">Full Name:</label>
             <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="e.g., Sarah Jenkins">
+            <span class="error-message" id="name-error" aria-live="polite"></span>
           </div>
 
           <div class="form-group">
             <label for="customer-email">Email Address:</label>
             <input type="email" id="customer-email" name="customer_email" required placeholder="e.g., sarah@example.com">
+            <span class="error-message" id="email-error" aria-live="polite"></span>
           </div>
         </fieldset>
 
@@ -65,16 +69,19 @@
               <option value="event-catering">Event / Catering Inquiry</option>
               <option value="general-question">General Question</option>
             </select>
+            <span class="error-message" id="type-error" aria-live="polite"></span>
           </div>
 
           <div class="form-group">
             <label for="pickup-date">Preferred Pickup Date:</label>
             <input type="date" id="pickup-date" name="pickup_date" required>
+            <span class="error-message" id="date-error" aria-live="polite"></span>
           </div>
 
           <div class="form-group">
             <label for="item-details">Item Details and Quantities:</label>
             <textarea id="item-details" name="item_details" rows="4" required placeholder="List the breads, pastries, or cake flavors and quantities you would like..."></textarea>
+            <span class="error-message" id="items-error" aria-live="polite"></span>
           </div>
 
           <div class="form-group">
@@ -84,6 +91,7 @@
         </fieldset>
 
         <button type="submit" class="btn-primary">Submit Request</button>
+        <div id="form-success-msg" class="success-banner" hidden></div>
       </form>
     </section>
   </main>
@@ -94,5 +102,6 @@
       <p>412 Maple Street | Phone: (555) 234-8890</p>
     </div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

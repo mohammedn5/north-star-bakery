@@ -28,46 +28,48 @@
   </header>
 
   <main class="container">
+    <section class="card interactive-planner" aria-labelledby="planner-heading">
+      <h2 id="planner-heading">Interactive Pre-Order &amp; Favorites Planner</h2>
+      <p>Filter our baked goods by category, save your favorite items for later visits, and build a custom pre-order list that automatically carries over to the Contact page.</p>
+
+      <div class="filter-bar" role="group" aria-label="Filter menu items by category">
+        <button type="button" class="filter-btn active" data-category="all">All Items</button>
+        <button type="button" class="filter-btn" data-category="breads">Artisan Breads</button>
+        <button type="button" class="filter-btn" data-category="pastries">Morning Pastries</button>
+        <button type="button" class="filter-btn" data-category="cakes">Celebration Cakes</button>
+      </div>
+
+      <div id="interactive-menu-grid" class="menu-cards-grid"></div>
+
+      <div class="planner-summary-box">
+        <div class="summary-header">
+          <h3>Your Saved Pre-Order Box (<span id="saved-count">0</span> items)</h3>
+          <button type="button" id="clear-saved-btn" class="btn-secondary">Clear Saved Items</button>
+        </div>
+        <ul id="saved-items-list" class="saved-items-list">
+          <li class="empty-msg">No items saved yet. Click "Add to Pre-Order" on any baked good above.</li>
+        </ul>
+        <p class="estimated-total"><strong>Estimated Pre-Order Total:</strong> $<span id="estimated-total">0.00</span></p>
+        <a href="contact.html" class="btn-primary">Proceed to Pre-Order Form</a>
+      </div>
+    </section>
+
     <section class="card">
       <h2>Signature Loaf Spotlight</h2>
       <figure class="signature-figure">
-        <img src="bakery-signature-loaf.jpg" alt="Golden round country sourdough boule scored with a leaf pattern resting on a flour-dusted board">
+        <img src="bakery-signature-loaf.png" alt="Golden round country sourdough boule scored with a leaf pattern resting on a flour-dusted board">
         <figcaption>Our Signature Country Sourdough Boule, fermented for 24 hours for a tangy flavor and crisp crust ($8.50 per loaf).</figcaption>
       </figure>
     </section>
 
     <section class="card">
-      <h2>Artisan Breads</h2>
-      <img src="bakery-bread.jpg" alt="Assortment of freshly baked baguettes, multigrain loaves, and rye bread arranged in wicker baskets" class="section-banner-img">
+      <h2>Artisan Breads Overview</h2>
+      <img src="bakery-bread.png" alt="Assortment of freshly baked baguettes, multigrain loaves, and rye bread arranged in wicker baskets" class="section-banner-img">
       <ul class="menu-list">
-        <li><strong>Classic French Baguette ($4.25 – $4.75):</strong> Crisp golden crust with a light, airy interior baked twice daily.</li>
-        <li><strong>Seeded Harvest Multigrain ($7.50 – $8.25):</strong> Hearty whole wheat loaf packed with toasted sunflower, flax, and sesame seeds.</li>
-        <li><strong>Rosemary Olive Oil Ciabatta ($6.50 – $7.00):</strong> Soft, chewy Italian-style bread infused with extra virgin olive oil and fresh garden rosemary.</li>
+        <li><strong>Classic French Baguette ($4.50):</strong> Crisp golden crust with a light, airy interior baked twice daily.</li>
+        <li><strong>Seeded Harvest Multigrain ($7.75):</strong> Hearty whole wheat loaf packed with toasted sunflower, flax, and sesame seeds.</li>
+        <li><strong>Rosemary Olive Oil Ciabatta ($6.75):</strong> Soft, chewy Italian-style bread infused with extra virgin olive oil and fresh garden rosemary.</li>
       </ul>
-    </section>
-
-    <div class="two-col-row">
-      <section class="card">
-        <h2>Morning Pastries</h2>
-        <ul class="menu-list">
-          <li><strong>Classic Butter Croissant ($4.00 – $4.50):</strong> 27 delicate, flaky layers made with cultured European-style butter.</li>
-          <li><strong>Almond Frangipane Croissant ($5.25 – $5.75):</strong> Twice-baked croissant filled with rich almond cream and topped with toasted sliced almonds.</li>
-          <li><strong>Seasonal Berry Danish ($4.75 – $5.50):</strong> Crisp puff pastry topped with vanilla bean pastry cream and local berries.</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>Celebration Cakes</h2>
-        <ul class="menu-list">
-          <li><strong>Vanilla Bean &amp; Berry Layer Cake ($38.00 – $65.00):</strong> Three layers of moist vanilla sponge with whipped mascarpone and fresh strawberries.</li>
-          <li><strong>Dark Chocolate Ganache Torte ($42.00 – $70.00):</strong> Rich bittersweet chocolate cake finished with silky dark chocolate glaze.</li>
-          <li><strong>Lemon Elderflower Loaf Cake ($24.00 – $30.00):</strong> Bright citrus pound cake drizzled with floral elderflower icing.</li>
-        </ul>
-      </section>
-    </div>
-
-    <section class="card cta-box">
-      <p>Ready to reserve items for pickup? Visit our <a href="contact.html" class="btn-primary">Contact &amp; Pre-Order Page</a> to submit your request.</p>
     </section>
   </main>
 
@@ -77,5 +79,6 @@
       <p>412 Maple Street | Phone: (555) 234-8890</p>
     </div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

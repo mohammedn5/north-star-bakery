@@ -201,7 +201,135 @@ main.container {
   color: #2B2520;
 }
 
-/* Contact & Pre-Order Form */
+.btn-secondary {
+  background-color: #FFF8F0;
+  color: #5C3317;
+  border: 1px solid #5C3317;
+  padding: 0.45rem 0.9rem;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-secondary:hover {
+  background-color: #D9823B;
+  color: #2B2520;
+  border-color: #D9823B;
+}
+
+/* Interactive Pre-Order Planner (Touchstone 4) */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.filter-btn {
+  background-color: #FFF8F0;
+  color: #5C3317;
+  border: 1px solid #D9823B;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #5C3317;
+  color: #FFF8F0;
+}
+
+.menu-cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.product-item-card {
+  background-color: #FFF8F0;
+  border: 1px solid #E6D5C3;
+  border-radius: 6px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.product-item-card h3 {
+  font-size: 1.15rem;
+}
+
+.product-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: #D9823B;
+  color: #2B2520;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  width: fit-content;
+}
+
+.product-price {
+  font-weight: 700;
+  color: #5C3317;
+}
+
+.planner-summary-box {
+  background-color: #FFF8F0;
+  border: 2px solid #D9823B;
+  border-radius: 8px;
+  padding: 1.15rem;
+}
+
+.summary-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.saved-items-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+
+.saved-items-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FFFFFF;
+  padding: 0.45rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #E6D5C3;
+}
+
+.remove-item-btn {
+  background: none;
+  border: none;
+  color: #9E2A2B;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.estimated-total {
+  font-size: 1.05rem;
+  color: #5C3317;
+}
+
+/* Contact & Pre-Order Form + Validation */
 .order-form {
   display: flex;
   flex-direction: column;
@@ -254,6 +382,38 @@ main.container {
   border-color: #5C3317;
 }
 
+.input-invalid {
+  border: 2px solid #B02A37 !important;
+  background-color: #FFF5F5 !important;
+}
+
+.error-message {
+  color: #B02A37;
+  font-size: 0.88rem;
+  font-weight: 600;
+  min-height: 1.1rem;
+}
+
+.storage-notice {
+  background-color: #FFF8F0;
+  border-left: 4px solid #D9823B;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #5C3317;
+}
+
+.success-banner {
+  background-color: #EBF7EE;
+  border: 1px solid #2D6A4F;
+  color: #1B4332;
+  padding: 0.85rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
 /* Footer */
 .site-footer {
   background-color: #5C3317;
@@ -291,5 +451,14 @@ main.container {
 
   .two-col-row > .card {
     flex: 1;
+  }
+
+  .menu-cards-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .product-item-card {
+    width: calc(33.333% - 0.7rem);
   }
 }
