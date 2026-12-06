@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="bakery-logo.png" alt="North Star Bakery emblem with a golden wheat stalk and star" class="logo">
+        <h1>North Star Bakery</h1>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card hero-section">
+      <div class="hero-text">
+        <h2>Welcome to Your Neighborhood Bakery</h2>
+        <p>At North Star Bakery, every morning begins before sunrise with warm ovens, stone-milled flour, and recipes passed down through generations. Whether you are grabbing a morning croissant on your commute or ordering a custom cake for a family celebration, we bake everything fresh from scratch.</p>
+        <a href="products.html" class="btn-primary">Explore Our Menu</a>
+      </div>
+      <div class="hero-media">
+        <img src="bakery-storefront.jpg" alt="Warm brick storefront of North Star Bakery with fresh bread displays visible through the front window">
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>What We Are Known For</h2>
+      <ul class="feature-list">
+        <li><strong>Artisan Sourdough:</strong> Slow-fermented country sourdough loaves with a crisp caramelized crust.</li>
+        <li><strong>Morning Pastries:</strong> Flaky, all-butter croissants and seasonal fruit tarts baked every morning.</li>
+        <li><strong>Custom Cakes:</strong> Hand-decorated celebration cakes made with local dairy and organic berries.</li>
+      </ul>
+    </section>
+
+    <section class="card featured-section">
+      <h2>Featured Item of the Week</h2>
+      <picture>
+        <source media="(min-width: 768px)" srcset="bakery-feature-large.jpg">
+        <img src="bakery-feature-small.jpg" alt="Freshly baked cinnamon cardamom morning buns glazed with honey on a wooden cooling rack">
+      </picture>
+      <p>Try our limited-batch <strong>Honey Cardamom Morning Buns</strong>, baked fresh every Friday through Sunday morning while supplies last.</p>
+    </section>
+
+    <div class="two-col-row">
+      <section class="card">
+        <h2>Listen to a Welcome Note from Our Head Baker</h2>
+        <p>Hear a quick greeting from Clara Bennett about our morning bake schedule and weekend specials.</p>
+        <audio controls>
+          <source src="bakery-welcome.mp3" type="audio/mpeg">
+          Your browser does not support the audio element. You can visit our bakery counter in person or check our About page to learn more about our daily baking schedule.
+        </audio>
+      </section>
+
+      <section class="card">
+        <h2>Hours and Location</h2>
+        <p><strong>Address:</strong> 412 Maple Street, Riverdale District</p>
+        <p><strong>Tuesday – Saturday:</strong> 6:30 AM – 6:00 PM</p>
+        <p><strong>Sunday:</strong> 7:30 AM – 3:00 PM | <strong>Monday:</strong> Closed</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+      <p>412 Maple Street | Phone: (555) 234-8890</p>
+    </div>
+  </footer>
+</body>
+</html>

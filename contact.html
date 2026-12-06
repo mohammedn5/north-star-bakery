@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Contact &amp; Pre-Orders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="bakery-logo.png" alt="North Star Bakery emblem with a golden wheat stalk and star" class="logo">
+        <h1>Contact &amp; Pre-Orders</h1>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Visit or Call Us</h2>
+      <p><strong>Bakery Address:</strong> 412 Maple Street, Riverdale District</p>
+      <p><strong>Phone:</strong> (555) 234-8890 | <strong>Email:</strong> orders@northstarbakery.example.com</p>
+      <p><strong>Operating Hours:</strong> Tuesday – Saturday: 6:30 AM – 6:00 PM | Sunday: 7:30 AM – 3:00 PM | Closed Mondays</p>
+    </section>
+
+    <section class="card">
+      <h2>Send an Inquiry or Pre-Order Request</h2>
+      <p>Planning a family dinner, office breakfast, or weekend pickup? Fill out the form below at least 48 hours in advance and our team will confirm your order details by email.</p>
+
+      <form action="#" method="post" class="order-form">
+        <fieldset>
+          <legend>Customer Contact Details</legend>
+
+          <div class="form-group">
+            <label for="customer-name">Full Name:</label>
+            <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="e.g., Sarah Jenkins">
+          </div>
+
+          <div class="form-group">
+            <label for="customer-email">Email Address:</label>
+            <input type="email" id="customer-email" name="customer_email" required placeholder="e.g., sarah@example.com">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order &amp; Pickup Information</legend>
+
+          <div class="form-group">
+            <label for="request-type">Request Type:</label>
+            <select id="request-type" name="request_type" required>
+              <option value="">-- Please choose an option --</option>
+              <option value="pre-order">Bakery Pre-Order</option>
+              <option value="event-catering">Event / Catering Inquiry</option>
+              <option value="general-question">General Question</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="pickup-date">Preferred Pickup Date:</label>
+            <input type="date" id="pickup-date" name="pickup_date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="item-details">Item Details and Quantities:</label>
+            <textarea id="item-details" name="item_details" rows="4" required placeholder="List the breads, pastries, or cake flavors and quantities you would like..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="allergy-notes">Allergy or Dietary Notes (Optional):</label>
+            <textarea id="allergy-notes" name="allergy_notes" rows="3" placeholder="Let us know about any nut, dairy, gluten, or other food sensitivities..."></textarea>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn-primary">Submit Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+      <p>412 Maple Street | Phone: (555) 234-8890</p>
+    </div>
+  </footer>
+</body>
+</html>

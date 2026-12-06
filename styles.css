@@ -1,0 +1,295 @@
+/* =========================================================
+   North Star Bakery - Visual Design & Responsive Stylesheet
+   Color Palette (4 Colors):
+   1. Warm Cream Background: #FFF8F0
+   2. Rich Espresso Brown:   #5C3317
+   3. Warm Golden Crust:     #D9823B
+   4. Deep Charcoal Text:    #2B2520
+   Typography (2 Font Families):
+   - Headings: 'Lora', Georgia, serif
+   - Body:     'Open Sans', Arial, sans-serif
+   ========================================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  background-color: #FFF8F0;
+  color: #2B2520;
+  line-height: 1.65;
+  font-size: 16px;
+}
+
+h1, h2, h3, legend {
+  font-family: 'Lora', Georgia, serif;
+  color: #5C3317;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 1.75rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid #D9823B;
+  padding-bottom: 0.35rem;
+}
+
+p {
+  margin-bottom: 0.9rem;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+audio {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.container {
+  width: 92%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* Header & Navigation (Mobile-First Flexbox) */
+.site-header {
+  background-color: #5C3317;
+  color: #FFF8F0;
+  padding: 1rem 0;
+  border-bottom: 4px solid #D9823B;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand h1 {
+  color: #FFF8F0;
+  font-size: 1.6rem;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background-color: #FFF8F0;
+  padding: 4px;
+  border-radius: 50%;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.nav-list a {
+  display: inline-block;
+  text-decoration: none;
+  color: #FFF8F0;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  background-color: #D9823B;
+  color: #2B2520;
+}
+
+/* Main Content Cards & Flexbox Rows */
+main.container {
+  padding: 1.5rem 0 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #E6D5C3;
+  border-radius: 8px;
+  padding: 1.35rem;
+  box-shadow: 0 2px 6px rgba(43, 37, 32, 0.06);
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.two-col-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.feature-list,
+.menu-list {
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.signature-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.signature-figure figcaption {
+  font-style: italic;
+  color: #5C3317;
+  font-size: 0.95rem;
+}
+
+.section-banner-img {
+  margin-bottom: 1rem;
+  max-height: 280px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.cta-box {
+  text-align: center;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-block;
+  background-color: #5C3317;
+  color: #FFF8F0;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 0.4rem;
+}
+
+.btn-primary:hover {
+  background-color: #D9823B;
+  color: #2B2520;
+}
+
+/* Contact & Pre-Order Form */
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.order-form fieldset {
+  border: 1px solid #D9823B;
+  border-radius: 6px;
+  padding: 1rem 1.15rem;
+  background-color: #FFF8F0;
+}
+
+.order-form legend {
+  font-weight: 700;
+  padding: 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #2B2520;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #B8A390;
+  border-radius: 4px;
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 1rem;
+  background-color: #FFFFFF;
+  color: #2B2520;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid #D9823B;
+  border-color: #5C3317;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #5C3317;
+  color: #FFF8F0;
+  text-align: center;
+  padding: 1.25rem 0;
+  border-top: 4px solid #D9823B;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin-bottom: 0.3rem;
+}
+
+/* Desktop & Tablet Media Query */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-section {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-text,
+  .hero-media {
+    flex: 1;
+  }
+
+  .two-col-row {
+    flex-direction: row;
+  }
+
+  .two-col-row > .card {
+    flex: 1;
+  }
+}
